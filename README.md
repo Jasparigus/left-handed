@@ -10,7 +10,8 @@ A [RuneLite](https://runelite.net) plugin generated from the official
 The plugin wraps the GPU plugin's draw callbacks and mirrors the local player's model
 (vertex X, face winding and per-corner colors) only for the duration of its `drawTemp` upload. Requires the
 GPU plugin (default); the CPU renderer has no equivalent hook point, so nothing changes
-there. Modes: OFF, ALWAYS, BOW_ONLY (mirrors while a bow is wielded).
+there. Modes: OFF, ALWAYS, BOW_ONLY (mirrors while a bow is wielded), EXCEPT_BOWS (mirrors
+unless a bow is wielded).
 
 ## Local toolchain (fully self-contained)
 

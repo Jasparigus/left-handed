@@ -76,10 +76,11 @@ public class LeftHandedPlugin extends Plugin
 		// attach() is polled rather than event-driven: it idempotently self-heals every slot
 		// transition (GPU plugin toggles reclaiming/emptying the slot, other model-swap plugins
 		// stacking on top) within one tick.
-		if (config.mode() != LeftHandedConfig.LeftHandMode.OFF)
+		final LeftHandedConfig.LeftHandMode mode = config.mode();
+		if (mode != LeftHandedConfig.LeftHandMode.OFF)
 		{
 			attach();
-			if (config.mode() == LeftHandedConfig.LeftHandMode.BOW_ONLY)
+			if (mode == LeftHandedConfig.LeftHandMode.BOW_ONLY || mode == LeftHandedConfig.LeftHandMode.EXCEPT_BOW)
 			{
 				bowEquipped = detectBow();
 			}
@@ -158,6 +159,8 @@ public class LeftHandedPlugin extends Plugin
 				return true;
 			case BOW_ONLY:
 				return bowEquipped;
+			case EXCEPT_BOW:
+				return !bowEquipped;
 			default:
 				return false;
 		}
