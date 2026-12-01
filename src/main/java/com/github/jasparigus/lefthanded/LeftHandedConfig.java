@@ -13,13 +13,16 @@ public interface LeftHandedConfig extends Config
 	{
 		OFF,
 		ALWAYS,
-		BOW_ONLY
+		BOW_ONLY,
+		EXCEPT_BOW
 	}
 
 	@ConfigItem(
 		keyName = "mode",
 		name = "Mode",
-		description = "OFF: nothing. ALWAYS: mirror your character always. BOW_ONLY: mirror while a bow is wielded",
+		description = "OFF: nothing. ALWAYS: mirror your character always." +
+			"BOW_ONLY: mirror while a bow is wielded (true righty). " +
+			"EXCEPT_BOW: mirror unless a bow is wielded (true lefty).",
 		position = 0
 	)
 	default LeftHandMode mode()
@@ -29,10 +32,10 @@ public interface LeftHandedConfig extends Config
 
 	@ConfigItem(
 		keyName = "mirrorCrossbows",
-		name = "Mirror crossbows",
-		description = "In BOW ONLY mode, crossbows also trigger the mirror. OSRS crossbows are one-handed, " +
-			"so unchecking this (no mirror for crossbows) is reasonable if you prefer to think of them as " +
-			"trigger-hand weapons.",
+		name = "Treat crossbows as bows",
+		description = "Crossbows count as bows: in BOW_ONLY mode they trigger the mirror, in EXCEPT_BOW mode " +
+			"they suppress it. OSRS crossbows are one-handed, so unchecking this (crossbows behave like any " +
+			"other weapon) is reasonable if you prefer to think of them as trigger-hand weapons.",
 		position = 1
 	)
 	default boolean mirrorCrossbows()
