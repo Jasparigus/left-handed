@@ -7,7 +7,7 @@ A [RuneLite](https://runelite.net) plugin generated from the official
 
 ## Demo
 
-<video src="https://raw.githubusercontent.com/Jasparigus/left-handed/master/screenshots/demo.mp4" controls width="660"></video>
+![Demo: left-handed mirroring in combat](screenshots/demo.gif)
 
 [Watch the demo video](https://raw.githubusercontent.com/Jasparigus/left-handed/master/screenshots/demo.mp4) (mp4, 22s)
 
