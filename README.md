@@ -5,6 +5,16 @@ A [RuneLite](https://runelite.net) plugin generated from the official
 [plugin-hub template](https://github.com/runelite/plugin-hub-tooling) via
 `create_new_plugin.py`.
 
+## Demo
+
+<video src="https://raw.githubusercontent.com/Jasparigus/left-handed/master/screenshots/demo.mp4" controls width="660"></video>
+
+[Watch the demo video](https://raw.githubusercontent.com/Jasparigus/left-handed/master/screenshots/demo.mp4) (mp4, 22s)
+
+| Sword (ALWAYS mode) | Bow (BOW_ONLY mode) |
+|---|---|
+| ![Sword mirrored while ALWAYS mode is on](screenshots/always.png) | ![Bow mirrored while BOW_ONLY mode is on](screenshots/bow-only.png) |
+
 ## How it works
 
 The plugin wraps the GPU plugin's draw callbacks and mirrors the local player's model
